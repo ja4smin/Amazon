@@ -1,0 +1,15 @@
+.top-nav {
+    display: flex;
+    align-items: center;
+    background-color: #06583e;
+    height: 60px;
+}
+
+.amazon-logo {
+    background-image: url("../images/amazon-logo-sheet.png");
+    background-position: -237px -295px;
+    background-size: 350px auto;
+    background-repeat: no-repeat;
+    width: 97px;
+    height: 33px;
+}
