@@ -1,4 +1,5 @@
 /* upper nav bar section */
+
 .top-nav {
   display: flex;
   align-items: center;
@@ -7,6 +8,7 @@
 }
 
 /* logo image on the top left */
+
 .amazon-logo {
   background-image: url("../images/amazon-logo-sheet.png");
   background-position: -237px -295px;
@@ -19,6 +21,7 @@
 }
 
 /* the lower nav bar list section */
+
 .bottom-nav {
   background-color: #085749;
   height: 39px;
@@ -186,12 +189,77 @@
   font-size: 14px;
   font-weight: 700;
 }
+
 .language .dropdown-arrow {
   border-top-color: rgb(167, 172, 178);
   transform: translateY(3px);
 }
 
-/* sign in section */
-.hello {
+/* shared navbar styles to avoid repeated code*/
+
+.account,
+.returns,
+.shopping-cart {
+  display: flex;
+  color: white;
+}
+
+.account,
+.returns {
+  flex-direction: column;
+}
+
+/*returns and orders section*/
+
+#returns {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+#orders {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* account sign in section */
+
+.account-bottom {
+  display: flex;
   align-items: center;
+}
+
+#hello {
+  font-size: 12px;
+  font-weight: 400;
+  height: 14px;
+}
+
+/* shopping cart section */
+
+.shopping-cart {
+  align-items: flex-end;
+}
+
+.cart-icon {
+  position: relative;
+  background-image: url("../images/amazon-logo-sheet.png");
+  background-position: -10px -340px;
+  background-size: 350px auto;
+  background-repeat: no-repeat;
+  width: 38px;
+  height: 26px;
+}
+
+#num-items {
+  position: absolute;
+  top: -5px;
+  left: 13px;
+  width: 19px;
+  height: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
