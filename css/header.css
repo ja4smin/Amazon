@@ -1,15 +1,78 @@
 .top-nav {
-    display: flex;
-    align-items: center;
-    background-color: #06583e;
-    height: 60px;
+  display: flex;
+  align-items: center;
+  background-color: #004334;
+  height: 60px;
 }
 
 .amazon-logo {
-    background-image: url("../images/amazon-logo-sheet.png");
-    background-position: -237px -295px;
-    background-size: 350px auto;
-    background-repeat: no-repeat;
-    width: 97px;
-    height: 33px;
+  background-image: url("../images/amazon-logo-sheet.png");
+  background-position: -237px -295px;
+  background-size: 350px auto;
+  background-repeat: no-repeat;
+  width: 97px;
+  height: 33px;
+  margin-left: 5px;
+}
+
+.bottom-nav {
+  background-color: #085749;
+}
+
+.bottom-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 0;
+  list-style: none;
+}
+
+.bottom-nav a {
+  color: white;
+  text-decoration: none;
+}
+
+#delivery-icon {
+  background-image: url("../images/amazon-logo-sheet.png");
+  background-position: -71px -378px;
+  background-size: 350px auto;
+  box-sizing: border-box;
+  color: rgb(214, 214, 214);
+  cursor: pointer;
+  display: flex;
+  float: none;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  height: 18px;
+  width: 15px;
+  margin-left: 20px;
+  margin-top: 12px;
+}
+
+.delivery-container {
+  display: flex;
+  gap: 5px;
+}
+
+.deliver {
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+#deliver-to {
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 12px;
+  height: 14px;
+  font-weight: 400;
+  color: rgb(204, 204, 204);
+}
+
+#country {
+  color: white;
+  float: left;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  height: 16px;
 }
