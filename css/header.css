@@ -5,6 +5,8 @@
   align-items: center;
   background-color: #004334;
   height: 60px;
+  gap: 15px;
+  padding: 0 10px;
 }
 
 /* logo image on the top left */
@@ -94,6 +96,8 @@
   display: flex;
   align-items: center;
   margin-left: 5px;
+  flex: 1;
+  min-width: 0;
 }
 
 .dropdown-container {
@@ -141,7 +145,8 @@
   height: 40px;
   margin: 0px;
   outline-color: rgb(17, 17, 17);
-  width: 340.188px;
+  flex: 1;
+  min-width: 0;
   border: none;
 }
 
