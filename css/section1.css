@@ -1,0 +1,107 @@
+/* advertisement banner section */
+
+.ad-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  height: 55px;
+  background-color: white;
+  border: 1px solid #ccc;
+}
+
+.ad-title {
+  flex: 2;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  margin: 0;
+  padding-left: 12px;
+}
+
+.ad-products {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 100%;
+}
+
+.ad-banner img {
+  height: 100%;
+  object-fit: contain;
+}
+
+.ad-products img {
+  width: 35px;
+  height: 50px;
+  padding: 2px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* since the image is smaller on amazon had to adjust the size */
+.ad-products img:nth-child(3) {
+  padding: 6px;
+}
+
+.ad-brand {
+  max-width: 90px;
+}
+
+.ad-link {
+  flex: 1;
+  font-size: 12px;
+  color: #007185;
+  text-decoration: none;
+}
+
+.ad-sponsored {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin: 2px 7px 0 0;
+  font-size: 11px;
+  color: #555;
+}
+
+.info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: #969b9b;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* product category nav bar section */
+
+.category-navigation {
+  padding: 18px 18px 0;
+}
+
+.category-navigation ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  color: #565959;
+}
+
+.category-navigation a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.category-navigation a:hover {
+  text-decoration: underline;
+}
