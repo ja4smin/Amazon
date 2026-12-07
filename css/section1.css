@@ -105,3 +105,130 @@
 .category-navigation a:hover {
   text-decoration: underline;
 }
+
+/*main product section*/
+
+.product-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 35px 18px 0;
+}
+
+/*product gallery section*/
+
+.product-gallery {
+  flex: 45;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* Product gallery */
+
+.main-product-image {
+  position: relative;
+  width: 100%;
+  height: 425px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-product-image img {
+  max-width: 100%;
+  max-height: 425px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.full-view {
+  font-size: 13px;
+  color: #2162a1;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+.product-views {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  gap: 1.99%;
+  margin-top: 4px;
+  padding: 0;
+}
+
+.product-views img {
+  width: 12.58%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background-color: white;
+  border-radius: 7px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.product-views > img:first-child {
+  border: 2px solid #007185;
+}
+
+.more-views {
+  position: relative;
+  width: 12.58%;
+  aspect-ratio: 1;
+  border-radius: 7px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.more-views img {
+  width: 100%;
+  height: 100%;
+}
+
+.more-views-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.share-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 24px;
+  height: 24px;
+  background-image: url("../images/share-icon.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* product details section */
+
+.product-details {
+  flex: 35;
+  min-width: 0;
+}
+
+/*purchase sidebar section*/
+
+.purchase-sidebar {
+  flex: 20;
+  min-width: 0;
+}
