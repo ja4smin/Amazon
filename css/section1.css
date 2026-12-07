@@ -32,9 +32,18 @@
 }
 
 .ad-products img {
-  max-width: 60px;
+  width: 35px;
+  height: 50px;
+  padding: 2px;
   background-color: #f5f5f5;
   border-radius: 4px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* since the image is smaller on amazon had to adjust the size */
+.ad-products img:nth-child(3) {
+  padding: 6px;
 }
 
 .ad-brand {
@@ -43,7 +52,30 @@
 
 .ad-link {
   flex: 1;
-  font-size: 13px;
+  font-size: 12px;
   color: #007185;
   text-decoration: none;
+}
+
+.ad-sponsored {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin: 2px 7px 0 0;
+  font-size: 11px;
+  color: #555;
+}
+
+.info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: #969b9b;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
 }
