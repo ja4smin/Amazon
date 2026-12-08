@@ -375,6 +375,42 @@
   text-decoration: underline;
 }
 
+.product-description {
+  font-size: 14px;
+  line-height: 20px;
+  color: #0f1111;
+  padding-left: 18px;
+  margin: 10px 0;
+}
+
+.product-description li {
+  margin-bottom: 4px;
+}
+
+.more-details {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2162a1;
+  font-size: 14px;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+.more-details:hover {
+  text-decoration: underline;
+}
+
+.more-details-arrow {
+  color: #c45500;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.more-details {
+  gap: 4px;
+}
+
 /*purchase sidebar section*/
 
 .purchase-sidebar {
