@@ -425,6 +425,38 @@
   gap: 4px;
 }
 
+.prime-promo {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.prime-promo img {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+}
+
+.prime-promo-text {
+  display: flex;
+  flex-direction: column;
+  padding-left: 3.5%;
+}
+
+.prime-promo-text p {
+  margin: 0;
+}
+
+.prime-promo-text a {
+  color: #2162a1;
+  text-decoration: none;
+}
+
+.prime-promo-text a:hover {
+  text-decoration: underline;
+}
 /*purchase sidebar section*/
 
 .purchase-sidebar {
