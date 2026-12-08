@@ -278,7 +278,8 @@
   margin: 8px 0;
 }
 
-.product-rating .dropdown-arrow {
+.product-rating .dropdown-arrow,
+.shipping-returns .dropdown-arrow {
   width: 8px;
   height: 8px;
   border: none;
@@ -286,6 +287,7 @@
   border-bottom: 2px solid #0f1111;
   transform: rotate(45deg);
   margin: 0 4px 4px 0;
+  display: inline-block;
 }
 
 .product-price {
@@ -327,6 +329,134 @@
   margin: 6px 0;
 }
 
+.promo-offer {
+  font-size: 14px;
+  line-height: 20px;
+  margin: 20px 0 12px;
+}
+
+.promo-offer a {
+  color: #2162a1;
+  text-decoration: none;
+}
+
+.promo-offer a:hover {
+  text-decoration: underline;
+}
+
+.shipping-returns {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.shipping-returns p {
+  margin: 0;
+}
+
+.shipping-returns a {
+  color: #2162a1;
+  text-decoration: none;
+}
+
+.return-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.shipping-info {
+  color: #565959;
+}
+
+.other-sellers-info a {
+  text-decoration: underline;
+}
+
+.product-description {
+  font-size: 14px;
+  line-height: 20px;
+  color: #0f1111;
+  padding-left: 18px;
+  margin: 10px 0;
+}
+
+.product-description li {
+  margin-bottom: 4px;
+}
+
+.more-details,
+.report-issue {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2162a1;
+  font-size: 14px;
+  text-decoration: none;
+  margin: 10px 0;
+  line-height: 20px;
+}
+
+.more-details:hover,
+.report-issue:hover {
+  text-decoration: underline;
+}
+
+.more-details-arrow {
+  color: #cc6600;
+  font-size: 16.8px;
+  font-weight: 700;
+  line-height: 20px;
+  margin-left: 4px;
+}
+
+.more-details {
+  gap: 4px;
+}
+
+.report-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.report-issue {
+  gap: 4px;
+}
+
+.prime-promo {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.prime-promo img {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+}
+
+.prime-promo-text {
+  display: flex;
+  flex-direction: column;
+  padding-left: 3.5%;
+}
+
+.prime-promo-text p {
+  margin: 0;
+}
+
+.prime-promo-text a {
+  color: #2162a1;
+  text-decoration: none;
+}
+
+.prime-promo-text a:hover {
+  text-decoration: underline;
+}
 /*purchase sidebar section*/
 
 .purchase-sidebar {
