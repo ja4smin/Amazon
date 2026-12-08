@@ -272,7 +272,8 @@
   margin: 8px 0;
 }
 
-.product-details hr {
+.product-details hr,
+.purchase-box hr {
   border: none;
   border-top: 1px solid #ddd;
   margin: 8px 0;
@@ -531,4 +532,36 @@
 
 .buy-now {
   background-color: #ffa41c;
+}
+
+.purchase-info {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  column-gap: 8px;
+  row-gap: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  margin-top: 18px;
+  padding: 0 5px;
+}
+
+.purchase-label {
+  color: #565959;
+}
+
+.purchase-more {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  line-height: 16px;
+  min-height: 24px;
+  margin: 12px 5px;
+}
+
+.add-to-list {
+  background-color: white;
+  border: 0.666667px solid #888c8c;
+  border-radius: 8px;
+  text-align: left;
+  padding-left: 11px;
 }
