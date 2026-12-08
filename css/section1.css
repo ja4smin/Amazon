@@ -274,7 +274,7 @@
 
 .product-details hr,
 .purchase-box hr,
-.other-sellers-box {
+.other-sellers-box hr {
   border: none;
   border-top: 1px solid #ddd;
   margin: 8px 0;
@@ -470,7 +470,7 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
 }
 
 .purchase-box,
@@ -614,4 +614,53 @@
   transform: rotate(-45deg);
   flex-shrink: 0;
   margin: 0;
+}
+
+.sidebar-ad {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-ad-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d5d9d9;
+  border-radius: 2px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.sidebar-ad-image {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.sidebar-ad-title {
+  font-size: 14px;
+  line-height: 20px;
+  margin: 6px 0 0;
+}
+
+.sidebar-ad-price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.sidebar-ad-price .price-whole {
+  font-size: 22px;
+  line-height: 24px;
+}
+
+.prime-logo {
+  color: #007bff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.prime-check {
+  color: #ff6200;
 }
