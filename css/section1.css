@@ -387,7 +387,8 @@
   margin-bottom: 4px;
 }
 
-.more-details {
+.more-details,
+.report-issue {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -395,19 +396,32 @@
   font-size: 14px;
   text-decoration: none;
   margin: 10px 0;
+  line-height: 20px;
 }
 
-.more-details:hover {
+.more-details:hover,
+.report-issue:hover {
   text-decoration: underline;
 }
 
 .more-details-arrow {
-  color: #c45500;
-  font-size: 18px;
-  font-weight: bold;
+  color: #cc6600;
+  font-size: 16.8px;
+  font-weight: 700;
+  line-height: 20px;
+  margin-left: 4px;
 }
 
 .more-details {
+  gap: 4px;
+}
+
+.report-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.report-issue {
   gap: 4px;
 }
 
