@@ -279,7 +279,8 @@
 }
 
 .product-rating .dropdown-arrow,
-.shipping-returns .dropdown-arrow {
+.shipping-returns .dropdown-arrow,
+.purchase-box .dropdown-arrow {
   width: 8px;
   height: 8px;
   border: none;
@@ -356,7 +357,8 @@
   margin: 0;
 }
 
-.shipping-returns a {
+.shipping-returns a,
+.purchase-box a {
   color: #2162a1;
   text-decoration: none;
 }
@@ -457,9 +459,31 @@
 .prime-promo-text a:hover {
   text-decoration: underline;
 }
+
 /*purchase sidebar section*/
 
 .purchase-sidebar {
   flex: 20;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.purchase-box {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+  padding: 18px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.purchase-box .shipping-info {
+  margin: 4px 0 0;
+}
+
+.delivery-date {
+  margin: 12px 0;
 }
