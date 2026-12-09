@@ -153,13 +153,19 @@
 }
 
 .related-product-card .rating-stars {
+  /* 5 stars */
   width: 80px;
   height: 18px;
   background-position: -194px -488px;
 }
 
 .related-product-card .stars-45 {
+  /* 4.5 stars */
   background-position: -2px -440px;
+}
+
+.related-product-card .stars-4 {
+  background-position: -210px -488px;
 }
 
 .related-product-card .stars-3 {
