@@ -11,6 +11,7 @@
   font-size: 14px;
   line-height: 20px;
   color: #0f1111;
+  margin-right: -24px;
 }
 
 .related-products hr {
@@ -135,6 +136,11 @@
 }
 
 .related-product-card .price-whole {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.related-product-card .discount {
   font-size: 18px;
   line-height: 24px;
 }
