@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/header.css" />
     <link rel="stylesheet" href="css/section1.css" />
     <link rel="stylesheet" href="css/section2.css" />
+    <link rel="stylesheet" href="css/section3.css" />
   </head>
   <body>
     <header>
@@ -597,6 +598,7 @@
       </section>
 
       <!-- section 3 -->
+      <!-- frequently bought together section -->
 
       <section class="frequently-bought">
         <hr />
@@ -604,12 +606,113 @@
 
         <section class="frequently-container">
           <section class="frequently-items">
-            <article class="frequently-card"></article>
-            <article class="frequently-card"></article>
-            <article class="frequently-card"></article>
+            <!-- first item -->
+
+            <article class="frequently-card">
+              <section class="frequently-image-row">
+                <section class="frequently-image">
+                  <img src="images/main-pic.jpg" alt="Luffy figure" />
+                  <input
+                    type="checkbox"
+                    class="frequently-checkbox"
+                    aria-label="Select Luffy figure"
+                    checked
+                  />
+                </section>
+              </section>
+
+              <p class="frequently-title">
+                <strong>This item:</strong> Banpresto - One Piece - Monkey
+                D.Luffy Gear5 - III, Grandista Collectible Figure
+              </p>
+
+              <span class="price">
+                <span class="price-symbol">$</span>
+                <span class="price-whole">33</span>
+                <span class="price-fraction">24</span>
+              </span>
+            </article>
+
+            <!-- second item -->
+
+            <article class="frequently-card">
+              <section class="frequently-image-row">
+                <span class="frequently-plus">+</span>
+
+                <section class="frequently-image">
+                  <img
+                    src="images/relatedproduct1.jpg"
+                    alt="Marshall D. Teach figure"
+                  />
+                  <input
+                    type="checkbox"
+                    class="frequently-checkbox"
+                    aria-label="Select Marshall D. Teach figure"
+                    checked
+                  />
+                </section>
+              </section>
+
+              <a href="#" class="frequently-title">
+                Banpresto - One Piece - Marshall D.Teach, Grandista Collectible
+                Figure
+              </a>
+
+              <span class="price">
+                <span class="price-symbol">$</span>
+                <span class="price-whole">27</span>
+                <span class="price-fraction">44</span>
+              </span>
+            </article>
+
+            <!-- third item -->
+
+            <article class="frequently-card">
+              <section class="frequently-image-row">
+                <span class="frequently-plus">+</span>
+
+                <section class="frequently-image">
+                  <img
+                    src="images/frequentlyBought3.jpg"
+                    alt="Jewelry Bonney figure"
+                  />
+                  <input
+                    type="checkbox"
+                    class="frequently-checkbox"
+                    aria-label="Select Jewelry Bonney figure"
+                    checked
+                  />
+                </section>
+              </section>
+
+              <a href="#" class="frequently-title">
+                Banpresto - One Piece - Jewelry Bonney Grandista Figure
+              </a>
+
+              <span class="price">
+                <span class="price-symbol">$</span>
+                <span class="price-whole">25</span>
+                <span class="price-fraction">49</span>
+              </span>
+            </article>
           </section>
 
-          <section class="frequently-summary"></section>
+          <section class="frequently-summary">
+            <p class="frequently-total">Total price: <span>$86.17</span></p>
+
+            <button class="purchase-button add-to-cart" type="button">
+              Add all 3 to Cart
+            </button>
+
+            <section class="frequently-notice">
+              <span class="info-icon">i</span>
+
+              <p>
+                Some of these items ship sooner than the others.
+                <a href="#">Show details</a>
+              </p>
+            </section>
+          </section>
         </section>
       </section>
     </main>
