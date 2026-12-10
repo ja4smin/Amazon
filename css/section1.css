@@ -153,6 +153,11 @@
   margin: 10px 0;
 }
 
+.full-view:hover {
+  text-decoration: underline;
+  color: #204461;
+}
+
 .product-views {
   display: flex;
   justify-content: center;

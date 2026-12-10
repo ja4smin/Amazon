@@ -3,7 +3,7 @@
 .frequently-bought {
   display: flex;
   flex-direction: column;
-  padding: 0 18px;
+  padding: 36px 18px 0;
 }
 
 .frequently-bought hr {
@@ -16,8 +16,9 @@
 .frequently-bought h2 {
   font-size: 20px;
   font-weight: 700;
-  line-height: 28px;
-  margin: 0 0 12px;
+  line-height: 32px;
+  margin: 0;
+  padding-bottom: 4px;
 }
 
 .frequently-container {
@@ -153,6 +154,14 @@ a.frequently-title:hover {
 .frequently-total span {
   font-size: 18px;
   line-height: 24px;
+}
+
+.frequently-total sup {
+  font-size: 11px;
+  line-height: normal;
+  position: relative;
+  top: -3.3px;
+  vertical-align: baseline;
 }
 
 .frequently-notice {
