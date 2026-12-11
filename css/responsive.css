@@ -89,12 +89,18 @@
   .frequently-items {
     min-width: 0;
     width: 100%;
+    overflow-x: auto;
+  }
+
+  .frequently-card {
+    flex-shrink: 0;
   }
 
   .frequently-summary {
     width: 100%;
     max-width: 280px;
     padding-top: 0;
+    align-self: center;
   }
 }
 
@@ -212,5 +218,31 @@
 
   .related-title h2 {
     font-size: 18px;
+  }
+
+  /* section 3  */
+
+  .frequently-bought {
+    padding: 0 12px;
+  }
+
+  .frequently-bought h2 {
+    font-size: 18px;
+  }
+
+  .frequently-card {
+    flex-basis: 180px;
+  }
+
+  .frequently-image {
+    padding: 8px 16px;
+  }
+
+  .frequently-image img {
+    max-width: 100%;
+  }
+
+  .frequently-notice {
+    margin-top: 16px;
   }
 }
