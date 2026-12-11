@@ -1,0 +1,248 @@
+/* tablet view */
+
+@media (max-width: 1023px) {
+  /* header */
+
+  .top-nav {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 8px;
+  }
+
+  .search-bar {
+    order: 1;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 8px 0 0;
+  }
+
+  .bottom-nav {
+    height: auto;
+  }
+
+  .bottom-nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 8px;
+    gap: 8px 16px;
+  }
+
+  .bottom-nav li {
+    flex-shrink: 0;
+  }
+
+  .category-navigation ul {
+    flex-wrap: wrap;
+  }
+
+  /* section 1 */
+
+  .product-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 24px 16px 0;
+  }
+
+  .purchase-sidebar {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .purchase-sidebar > * {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* section 2 */
+
+  .related-products {
+    grid-column: 1 / 3;
+    grid-row: 3;
+    margin-right: 0;
+  }
+
+  .related-items {
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .related-product-card {
+    flex-shrink: 0;
+  }
+
+  /* section 3 */
+
+  .frequently-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .frequently-items {
+    min-width: 0;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .frequently-card {
+    flex-shrink: 0;
+  }
+
+  .frequently-summary {
+    width: 100%;
+    max-width: 280px;
+    padding-top: 0;
+    align-self: center;
+  }
+}
+
+/* mobile view */
+
+@media (max-width: 767px) {
+  /* header */
+
+  .delivery-container,
+  .language,
+  .returns,
+  .account-bottom .dropdown-arrow,
+  #cart {
+    display: none;
+  }
+
+  .top-nav {
+    justify-content: space-between;
+    padding: 8px;
+  }
+
+  .amazon-logo {
+    margin: 0;
+  }
+
+  .account {
+    margin-left: auto;
+    padding: 0 8px;
+  }
+
+  #hello {
+    font-size: 10px;
+  }
+
+  #acc-lists {
+    font-size: 12px;
+  }
+
+  .shopping-cart {
+    padding: 0 4px;
+    margin: 0;
+  }
+
+  .bottom-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    white-space: normal;
+    margin: 0;
+    padding: 8px;
+    gap: 8px 12px;
+    font-size: 12px;
+  }
+
+  .bottom-nav {
+    height: auto;
+  }
+
+  .ad-banner,
+  main > .ad-sponsored {
+    display: none;
+  }
+
+  /* section 1 */
+
+  .product-container {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    padding: 16px 12px;
+    gap: 20px;
+  }
+
+  .product-gallery,
+  .product-details,
+  .purchase-sidebar,
+  .related-products {
+    grid-column: 1;
+    grid-row: auto;
+    min-width: 0;
+  }
+
+  .product-title {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .main-product-image {
+    height: auto;
+  }
+
+  .main-product-image img {
+    max-height: 350px;
+  }
+
+  .purchase-sidebar {
+    flex-direction: column;
+  }
+
+  .purchase-sidebar > * {
+    width: 100%;
+  }
+
+  /* section 2 */
+
+  .related-header {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .related-title {
+    flex-wrap: wrap;
+  }
+
+  .related-title h2 {
+    font-size: 18px;
+  }
+
+  /* section 3  */
+
+  .frequently-bought {
+    padding: 0 12px;
+  }
+
+  .frequently-bought h2 {
+    font-size: 18px;
+  }
+
+  .frequently-card {
+    flex-basis: 180px;
+  }
+
+  .frequently-image {
+    padding: 8px 16px;
+  }
+
+  .frequently-image img {
+    max-width: 100%;
+  }
+
+  .frequently-notice {
+    margin-top: 16px;
+  }
+}
