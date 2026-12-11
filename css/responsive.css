@@ -69,6 +69,16 @@
     margin-right: 0;
   }
 
+  .related-items {
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .related-product-card {
+    flex-shrink: 0;
+  }
+
   /* section 3 */
 
   .frequently-container {
@@ -187,5 +197,20 @@
 
   .purchase-sidebar > * {
     width: 100%;
+  }
+
+  /* section 2 */
+
+  .related-header {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .related-title {
+    flex-wrap: wrap;
+  }
+
+  .related-title h2 {
+    font-size: 18px;
   }
 }
