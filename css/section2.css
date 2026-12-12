@@ -104,6 +104,10 @@
   background-position: -105px -7px;
 }
 
+.container-arrow:hover {
+  background-color: #f7fafa;
+}
+
 /*related items list*/
 
 .related-product-link {

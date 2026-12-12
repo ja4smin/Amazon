@@ -549,6 +549,18 @@
   background-color: #ffa41c;
 }
 
+.add-to-cart:hover {
+  background-color: #f7ca00;
+}
+
+.buy-now:hover {
+  background-color: #fa8900;
+}
+
+.add-to-list:hover {
+  background-color: #f7fafa;
+}
+
 .purchase-info {
   display: grid;
   grid-template-columns: 1fr 2fr;
