@@ -348,6 +348,24 @@
   border-radius: 0;
 }
 
+.dropdown-container:hover #search-dropdown {
+  color: black;
+}
+
+.dropdown-container:hover .dropdown-arrow {
+  border-top-color: black;
+}
+
+.dropdown-container:focus-within {
+  outline: 3px solid #ff9900;
+  outline-offset: -3px;
+}
+
+#search-dropdown:focus {
+  outline: none;
+  color: black;
+}
+
 .dropdown-container:hover {
   background-color: #d4d4d4;
   cursor: pointer;
@@ -379,7 +397,7 @@
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 
-.search-bar:focus-within::after {
+.search-bar:has(.search-input:focus)::after {
   outline: 3px solid #e78ac3;
   box-shadow: none;
 }
