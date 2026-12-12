@@ -6,6 +6,11 @@ The goal of this project is to reproduce the original webpage as accurately as p
 
 ## Project Links
 
-- [Original Amazon Page](AMAZON_URL)
-<!-- will add a live demo here once i finish it -->
-<!-- - [Live Demo – My Recreation](NETLIFY_URL) -->
+## Project Links
+
+- [Original Amazon Page](https://www.amazon.com/dp/B0GQZ72MLX/)
+- [Live Demo – My Recreation](https://amazon-dupe-jasmin.netlify.app/)
+
+## Disclaimer
+
+This project was created for educational purposes only. It is a static frontend recreation and is not affiliated with Amazon.
