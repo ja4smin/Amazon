@@ -357,3 +357,33 @@
   background-color: #8f135e;
   cursor: pointer;
 }
+
+/* add hovering and focus effect for search bar */
+
+.search-bar {
+  position: relative;
+}
+
+.search-bar::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 3px;
+  right: 4px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.search-bar:hover::after {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.search-bar:focus-within::after {
+  outline: 3px solid #e78ac3;
+  box-shadow: none;
+}
+
+.search-input:focus {
+  outline: none;
+}
