@@ -7,7 +7,7 @@ The goal of this project is to reproduce the original webpage as accurately as p
 ## Project Links
 
 - [Original Amazon Page](https://www.amazon.com/dp/B0GQZ72MLX/)
-- [Live Demo – My Recreation](https://amazon-dupe-jasmin.netlify.app/)
+- [Live Demo – My Recreation](https://amazon-dupe-jasmin.vercel.app/)
 
 ## Project Preview
 
