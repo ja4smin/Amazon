@@ -119,7 +119,6 @@
 /*product gallery section*/
 
 .product-gallery {
-  flex: 45;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -235,7 +234,6 @@
 /* product details section */
 
 .product-details {
-  flex: 35;
   min-width: 0;
 }
 
