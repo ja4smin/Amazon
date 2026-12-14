@@ -49,6 +49,14 @@
     padding: 24px 16px 0;
   }
 
+  /* disable the magnifying effect on smaller screens */
+
+  .zoom-wrapper .zoom-grid,
+  .zoom-wrapper .zoom-preview,
+  .zoom-wrapper:has(.zoom-zone:hover) .zoom-preview {
+    display: none;
+  }
+
   .purchase-sidebar {
     grid-column: 1 / 3;
     grid-row: 2;
